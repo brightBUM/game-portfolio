@@ -45,7 +45,7 @@ function Navbar() {
 
                 <a
                     href={assetPath(
-                        "/resume/Ram_Manohar_Resume.pdf"
+                        "/resume/Ram Manohar Resume pdf.pdf"
                     )}
                     target="_blank"
                     rel="noreferrer"
